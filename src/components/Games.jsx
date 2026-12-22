@@ -38,6 +38,9 @@ export default function Games() {
                   </div>
                   <a
                     href={game.href ?? `#${game.id}`}
+                    {...(game.href?.startsWith('http')
+                      ? { target: '_blank', rel: 'noopener noreferrer' }
+                      : {})}
                     className="mt-8 inline-flex h-12 w-fit items-center border border-line px-6 text-[0.75rem] tracking-[0.16em] uppercase transition-colors hover:border-paper hover:text-violet"
                   >
                     View game

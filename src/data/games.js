@@ -9,7 +9,7 @@ export const games = [
       'Wood Master: Furniture Craft is a casual mobile woodworking game where players design, build and customize furniture in their own workshop.',
     logo: woodMasterLogo,
     logoAlt: 'Wood Master: Furniture Craft',
-    href: null,
+    href: 'https://play.google.com/store/apps/details?id=com.woodmastertrmobilyaustas.app',
   },
 ]
 
